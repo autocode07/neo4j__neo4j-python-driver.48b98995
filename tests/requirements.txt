@@ -1,0 +1,6 @@
+git+https://github.com/neo4j-drivers/boltkit@4.2#egg=boltkit
+coverage
+pytest
+pytest-benchmark
+pytest-cov
+teamcity-messages

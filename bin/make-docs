@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+ROOT=$(dirname "$0")/..
+
+pip install --quiet --upgrade sphinx
+make -C ${ROOT}/docs html
+
+echo ""
+INDEX_FILE="${ROOT}/docs/build/html/index.html"
+echo "Documentation index file can be found at file://$(cd "$(dirname "${INDEX_FILE}")"; pwd)/$(basename "${INDEX_FILE}")"
